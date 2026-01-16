@@ -206,7 +206,7 @@ Resolved bottleneck in invoice matching through composite indexes & batch proces
 
 ---
 
-## 📊 GitHub Stats
+<!-- ## 📊 GitHub Stats
 
 <div align="center">
 
@@ -217,7 +217,7 @@ Resolved bottleneck in invoice matching through composite indexes & batch proces
 
 </div>
 
----
+--- -->
 
 ## 🎓 Education
 

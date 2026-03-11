@@ -2,7 +2,7 @@
 
 # 👋 Hello, I'm Gautam Kumar
 
-### 🚀 Team Lead - Software Engineer @ VMA Labs Pvt Ltd
+### 🚀 Software Engineer @ VMA Labs Pvt Ltd
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=3%2B+Years+Building+Scalable+Systems;Microservices+%7C+Event-Driven+Architecture;From+6+weeks+to+3+days+Integration;8K%2B+Events%2Fsec+with+Kafka" alt="Typing SVG" />
 
